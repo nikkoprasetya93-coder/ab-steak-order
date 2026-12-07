@@ -38,4 +38,4 @@ Web order bahan baku kitchen untuk AB Steak. Stack: Next.js, Supabase Auth + Pos
 
 ## Catatan deploy
 
-Deploy ke Vercel atau layanan Node.js, tambahkan tiga environment variable dari `.env.example` di pengaturan project hosting, lalu redeploy. Jangan taruh secret key dalam variable `NEXT_PUBLIC_*`. Supabase harus tetap mengaktifkan RLS.
+Deploy ke Vercel atau layanan Node.js, tambahkan tiga environment variable dari `.env.example` di pengaturan project hosting, lalu redeploy. Jangan taruh secret key dalam variable `NEXT_PUBLIC_*`.
